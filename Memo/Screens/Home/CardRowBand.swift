@@ -94,7 +94,7 @@ struct CardBandView<Content: View>: View {
             .background {
                 ZStack {
                     shape.fill(AppTheme.tintCoral)
-                    shape.stroke(AppTheme.ink, style: StrokeStyle(lineWidth: lineWidth, lineJoin: .round))
+                    shape.stroke(AppTheme.edge(AppTheme.tintCoral), style: StrokeStyle(lineWidth: lineWidth, lineJoin: .round))
                 }
                 .padding(.horizontal, -lineWidth)
             }
@@ -113,7 +113,7 @@ struct CardTableView: View {
             .fill(AppTheme.tintCoral)
             .overlay(alignment: .top) {
                 Rectangle()
-                    .fill(AppTheme.ink)
+                    .fill(AppTheme.edge(AppTheme.tintCoral))
                     .frame(height: lineWidth)
             }
             // De kaartjes staan achter de tafelrand: hun voet verdwijnt

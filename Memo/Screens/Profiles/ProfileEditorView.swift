@@ -56,7 +56,7 @@ struct ProfileEditorView: View {
                 radius: m.buttonCorner,
                 depth: m.defaultButton.depth,
                 border: m.border,
-                borderColor: canSave ? AppTheme.ink : AppTheme.offInk
+                borderColor: canSave ? nil : AppTheme.offInk
             ))
             .disabled(!canSave)
             .padding(.horizontal, m.gutter * 1.4)
@@ -224,7 +224,7 @@ struct ProfileEditorFormView: View {
             radius: m.cellCorner,
             depth: m.shallowDepth,
             border: m.thinBorder,
-            borderColor: picked ? AppTheme.coral : AppTheme.ink
+            borderColor: picked ? AppTheme.coral : nil
         ))
         .accessibilityLabel(label)
         .accessibilityAddTraits(picked ? .isSelected : [])
