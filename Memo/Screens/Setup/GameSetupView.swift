@@ -280,7 +280,7 @@ struct GameSetupView: View {
             radius: m.cardCorner,
             depth: picked ? m.depth : m.shallowDepth,
             border: m.border,
-            borderColor: picked ? AppTheme.coral : AppTheme.ink
+            borderColor: picked ? AppTheme.coral : nil
         ))
         .accessibilityLabel("\(size.title), \(size.subtitle)")
         .accessibilityAddTraits(picked ? .isSelected : [])
@@ -316,7 +316,7 @@ struct GameSetupView: View {
             radius: m.cardCorner,
             depth: m.depth,
             border: m.border,
-            borderColor: picked ? AppTheme.coral : AppTheme.ink
+            borderColor: picked ? AppTheme.coral : nil
         ))
         .accessibilityAddTraits(picked ? .isSelected : [])
     }
@@ -370,7 +370,7 @@ struct GameSetupView: View {
             radius: m.cardCorner,
             depth: picked ? m.depth : m.shallowDepth,
             border: m.border,
-            borderColor: picked ? AppTheme.coral : AppTheme.ink
+            borderColor: picked ? AppTheme.coral : nil
         ))
         .accessibilityLabel(
             locked

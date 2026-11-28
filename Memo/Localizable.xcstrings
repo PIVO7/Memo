@@ -2957,6 +2957,22 @@
         }
       }
     },
+    "Okki": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okki"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okki"
+          }
+        }
+      }
+    },
     "Oké": {
       "localizations": {
         "en": {
@@ -4026,6 +4042,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Touche pour fermer l'explication"
+          }
+        }
+      }
+    },
+    "Tik om Okki te laten juichen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to make Okki cheer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touche pour faire applaudir Okki"
           }
         }
       }

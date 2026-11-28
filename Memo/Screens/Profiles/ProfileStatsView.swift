@@ -167,7 +167,7 @@ struct ProfileStatsView: View {
                                 .fill(game.won ? AppTheme.amber : AppTheme.sky)
                                 .overlay {
                                     RoundedRectangle(cornerRadius: m.cellCorner, style: .continuous)
-                                        .strokeBorder(AppTheme.ink, lineWidth: m.thinBorder)
+                                        .strokeBorder(AppTheme.line, lineWidth: m.thinBorder)
                                 }
                                 // Nooit helemaal plat: ook een mager potje
                                 // verdient een zichtbaar blokje.
@@ -313,7 +313,7 @@ struct ProfileStatsView: View {
             .foregroundStyle(AppTheme.ink)
             .padding(m.captionSize * 0.26)
             .background(Circle().fill(AppTheme.card))
-            .overlay { Circle().strokeBorder(AppTheme.ink, lineWidth: m.thinBorder) }
+            .overlay { Circle().strokeBorder(AppTheme.line, lineWidth: m.thinBorder) }
     }
 
     /// De kop boven het slot: eerst wat er al klaarligt, pas daarna wat het

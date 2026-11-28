@@ -11,6 +11,18 @@ struct MatchCalloutView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
+        VStack(spacing: -m.gutter * 0.5) {
+            // Okki juicht mee bij elk gevonden paar.
+            OkkiView(mood: .cheer, size: m.displaySize * 3)
+            callout
+        }
+        .scaleEffect(reduceMotion ? 1 : 1.04)
+        .transition(reduceMotion ? .opacity : .opacity.combined(with: .scale(scale: 0.86)))
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
+
+    private var callout: some View {
         Text("Paar!")
             .textCase(.uppercase)
             .font(AppTheme.rounded(m.displaySize))
@@ -21,10 +33,6 @@ struct MatchCalloutView: View {
             .padding(.horizontal, m.gutter * 1.6)
             .padding(.vertical, m.gutter * 0.7)
             .toyBlock(fill: AppTheme.coral, radius: m.cellCorner, depth: m.heroDepth, border: m.border)
-            .scaleEffect(reduceMotion ? 1 : 1.04)
-            .transition(reduceMotion ? .opacity : .opacity.combined(with: .scale(scale: 0.86)))
-            .allowsHitTesting(false)
-            .accessibilityHidden(true)
     }
 }
 

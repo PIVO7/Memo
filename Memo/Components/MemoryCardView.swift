@@ -31,7 +31,7 @@ struct MemoryCardView: View {
         .background {
             if depth > 0 {
                 RoundedRectangle(cornerRadius: corner, style: .continuous)
-                    .fill(AppTheme.ink)
+                    .fill(showsFace ? AppTheme.line : AppTheme.edge(AppTheme.coral))
                     .offset(y: depth)
             }
         }
@@ -52,7 +52,7 @@ struct MemoryCardView: View {
                 .font(.system(size: size * 0.44, weight: .black))
                 .foregroundStyle(AvatarBadge.palette[card.face.colorIndex % AvatarBadge.palette.count])
             RoundedRectangle(cornerRadius: corner, style: .continuous)
-                .strokeBorder(AppTheme.ink, lineWidth: max(size * 0.045, 1.5))
+                .strokeBorder(AppTheme.line, lineWidth: max(size * 0.045, 1.5))
         }
     }
 
@@ -60,16 +60,16 @@ struct MemoryCardView: View {
         ZStack {
             if !card.isMatched {
                 RoundedRectangle(cornerRadius: corner, style: .continuous)
-                    .fill(AppTheme.ink)
+                    .fill(AppTheme.edge(AppTheme.coral))
                     .offset(y: max(size * 0.045, 2))
             }
             RoundedRectangle(cornerRadius: corner, style: .continuous)
                 .fill(AppTheme.coral)
             Image(systemName: "questionmark")
                 .font(.system(size: size * 0.4, weight: .black))
-                .foregroundStyle(AppTheme.ink.opacity(0.5))
+                .foregroundStyle(.white.opacity(0.9))
             RoundedRectangle(cornerRadius: corner, style: .continuous)
-                .strokeBorder(AppTheme.ink, lineWidth: max(size * 0.045, 1.5))
+                .strokeBorder(AppTheme.edge(AppTheme.coral), lineWidth: max(size * 0.045, 1.5))
         }
     }
 }

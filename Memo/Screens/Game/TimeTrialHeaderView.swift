@@ -29,7 +29,7 @@ struct TimeTrialHeaderView: View {
                     .padding(.horizontal, 7)
                     .padding(.vertical, 2)
                     .background(Capsule().fill(AppTheme.tintAmber))
-                    .overlay(Capsule().strokeBorder(AppTheme.ink, lineWidth: 1.5))
+                    .overlay(Capsule().strokeBorder(AppTheme.line, lineWidth: 1.5))
             }
             .frame(maxWidth: .infinity, alignment: .leading)
 

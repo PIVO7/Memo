@@ -378,7 +378,6 @@ struct GameView: View {
             case .flip:
                 CoachBubbleView(
                     text: String(localized: "Tik op een kaartje om het om te draaien."),
-                    icon: "hand.tap.fill",
                     onDismiss: hideCoachBubble
                 )
                 .padding(.top, m.tapTarget + m.gutter * 2)
@@ -386,7 +385,6 @@ struct GameView: View {
             case .second:
                 CoachBubbleView(
                     text: String(localized: "Draai er nog één om. Zijn ze hetzelfde? Dan heb je een paar!"),
-                    icon: "square.on.square",
                     onDismiss: hideCoachBubble
                 )
                 .padding(.top, m.tapTarget + m.gutter * 2)
@@ -394,7 +392,6 @@ struct GameView: View {
             case .remember:
                 CoachBubbleView(
                     text: String(localized: "Niet hetzelfde? Onthoud waar ze liggen, ze draaien weer om."),
-                    icon: "brain.head.profile",
                     onDismiss: hideCoachBubble
                 )
                 .padding(.top, m.tapTarget + m.gutter * 2)

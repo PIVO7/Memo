@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Een speelgoedtegeltje met een symbool: wit kaartje, dikke inktrand en
+/// Een speelgoedtegeltje met een symbool: wit kaartje, zachte rand en
 /// een kleur uit het avatarpalet. Overgenomen uit Raak; hier staat hij als
 /// blikvanger bovenaan de winkel en naast elk voordeel.
 struct TileBadge: View {
@@ -22,13 +22,13 @@ struct TileBadge: View {
                 .font(.system(size: size * 0.44, weight: .black))
                 .foregroundStyle(AvatarBadge.palette[colorIndex % AvatarBadge.palette.count])
             RoundedRectangle(cornerRadius: corner, style: .continuous)
-                .strokeBorder(AppTheme.ink, lineWidth: max(size * 0.045, 1.5))
+                .strokeBorder(AppTheme.line, lineWidth: max(size * 0.045, 1.5))
         }
         .frame(width: size, height: size)
         .background {
             if depth > 0 {
                 RoundedRectangle(cornerRadius: corner)
-                    .fill(AppTheme.ink)
+                    .fill(AppTheme.line)
                     .offset(y: depth)
             }
         }
